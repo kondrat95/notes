@@ -1,0 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    color: #000;
+    font-size: 14px;
+    line-height: 171%;
+}
+
+.header {
+    box-shadow: 0 1px 3px 0 rgba(11, 12, 13, 0.16), 0 0 1px 0 rgba(11, 12, 13, 0.24);
+    position: relative;
+}
+
+.main {
+    background: #fafafc;
+    padding-top: 24px;
+    height: 100vh;
+}
+
+.conteiner {
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.amount-notes {
+    display: flex;
+    gap: 12px;
+}
+
+.amount-notes_text {
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+
+.amount-notes__img {
+    width: 24px;
+    height: 24px;
+}
+
+.form {
+    padding: 24px;
+    box-shadow: 0 8px 12px 0 rgba(11, 12, 13, 0.08), 0 16px 24px 0 rgba(11, 12, 13, 0.04), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+    background: #fff;
+    border-radius: 4px;
+    color: #919191;
+}
+
+.creat-name {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+#note-name {
+    width: 344px;
+    height: 36px;
+    padding: 6px 12px;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    color: #000;
+    outline: none;
+}
+#note-name:hover {
+    border: 2px solid #457CDC;
+}
+#note-name:focus {
+    border: 1px solid #e8e8e8;
+}
+
+#note-name::placeholder {
+    line-height: 171%;
+    color: #919191;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.creat-form {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+#note-description {
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 6px 12px;
+    color: #000;
+    width: 848px;
+    height: 60px;
+    resize: none;
+    outline: none;
+}
+
+#note-description:hover {
+    border: 2px solid #457CDC;
+}
+#note-description:focus {
+    border: 1px solid #e8e8e8;
+}
+
+#note-description::placeholder {
+    color: #919191;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 171%;
+}
+
+.btn-submit {
+    border-radius: 10px;
+    padding: 6px 24px;
+    width: 232px;
+    height: 36px;
+    background: #457cdc;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+.btn-submit:hover {
+    box-shadow: 0 8px 12px 0 rgba(11, 12, 13, 0.5), 0 16px 24px 0 rgba(11, 12, 13, 0.08), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+}
+.svg {
+    stroke-width: 2px;
+    stroke: #fff;
+}
+
+.creat-form__tityl {
+    font-size: 12px;
+    line-height: 200%;
+}
+
+.creat-form_radio {
+    display: flex;
+    gap: 8px;
+    margin: 6px 0px 12px 0;
+}
+
+.creat-form_radio__btn {
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.creat-form_radio__btn:hover {
+    border: 2px solid #457CDC;
+}
+
+
+.creat-form_radio__btn--style {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+
+.active {
+    border: 2px solid #457CDC;
+}
+
+#yellow {
+    background: #f3db7d;
+}
+#green {
+    background: #c2f37d;
+}
+#blue {
+    background: #7de1f3;
+}
+#pink {
+    background: #f37d7d;
+}
+#violet {
+    background: #e77df3;
+}
+
+.catalog-notes {
+    margin-top: 24px;
+    position: relative;
+}
+
+.button-filter {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    font-size: 12px;
+    line-height: 200%;
+    margin-bottom: 12px;
+}
+
+.notes-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row-gap:24px;
+    grid-column-gap: 24px;
+    align-items: start;
+    grid-auto-rows: auto;
+}
+
+.notes-element {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(11, 12, 13, 0.08), 0 8px 16px 0 rgba(11, 12, 13, 0.04), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+    overflow: hidden;
+}
+
+.notes-element__header {
+    display: flex;
+    padding: 12px;
+    background: #f3db7d;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notes-element__header--btn {
+    display: flex;
+    gap: 12px;
+}
+.notes-element__header--title {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #292515;
+}
+
+.notes-element__header--like {
+    background: transparent;
+}
+.notes-element__header--remove {
+    background: transparent;
+}
+
+.notes-element__main {
+    padding: 12px;
+}
+
+.completed,
+.error-title,
+.error-description{
+    display: flex;
+    box-shadow: 0 8px 12px 0 rgba(11, 12, 13, 0.08), 0 16px 24px 0 rgba(11, 12, 13, 0.04), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+    background: #47b27d;
+    border-radius: 10px;
+    padding: 12px 24px;
+    gap: 10px;
+    position: absolute;
+    bottom: 75px;
+    right: -800px;
+    transition: right 0.5s ease, opacity 0.9s ease;
+}
+.displayed {
+    right: 64px;
+    transition: right 0.5s ease, opacity 0.9s ease;
+}
+
+.completed-img,
+.error-title-img,
+.error-description-img{
+    filter: invert(100%);
+}
+
+.completed-text,
+.error-title-text,
+.error-description-text{
+    color: #ffffff;
+}
+
+.error-title,
+.error-description{
+    background: #f23d5b;
+}
+
+#note-name.border-input,
+#note-description.border-input {
+    border: 1px solid #f23d5b;
+}
+
+
+
+.hidden-card {
+    display: none;
+}
+
+.visible-card {
+    display: block;
+}
+
+.message-notElement {
+    position: absolute;
+    top: 138px;
+    left: 370px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+.message-noElementOpen {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.massage-notElement__text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #000;
+    text-align: center;
+}
+

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="style.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+        <div class="conteiner">
+            <div class="wrapper">
+            <div class="logo">
+                <img src="assets/images/notes-logo.svg" alt="Notes">
+            </div>
+            <div class="amount-notes">
+                    <img class="amount-notes__img" src="assets/images/notes.svg" alt="Notes">
+                    <p class="amount-notes_text">Всего заметок: <span id="number-notes" class="amount-notes_number"></span></p>
+            </div>
+            </div>
+        </div>
+    </div>
+    <main class="main">
+        <div class="conteiner">
+            <section class="creation-notes">
+                    <form class="form" action="">
+                        <div class="creat-name">
+                            <label for="note-name">Название заметки</label>
+                            <input type="text" id="note-name" name="note-name" placeholder="Напишите название новой заметки...">
+                        </div>
+                        <div class="creat-form">
+                            <div class="creat-form_input">
+                                <label for="note-description">Описание новой заметки</label>
+                                <textarea id="note-description" name="note-description" placeholder="Напишите описание новой заметки..."></textarea>
+                            </div>
+                            <div class="creat-form_style">
+                                <label class="creat-form__tityl">Выберите цвет заметки</label>
+                                <div class="creat-form_radio">
+                                    <button id="1" class="creat-form_radio__btn active" type="button"  data-color="#f3db7d"><span id="yellow" class="creat-form_radio__btn--style"></span></button>
+                                    <button id="2" class="creat-form_radio__btn" type="button"  data-color="#c2f37d"><span id="green" class="creat-form_radio__btn--style"></span></button>
+                                    <button id="3" class="creat-form_radio__btn" type="button"  data-color="#7de1f3"><span id="blue" class="creat-form_radio__btn--style"></span></button>
+                                    <button id="4" class="creat-form_radio__btn" type="button"  data-color="#f37d7d"><span id="pink" class="creat-form_radio__btn--style"></span></button>
+                                    <button id="5" class="creat-form_radio__btn"  type="button" data-color="#e77df3"><span id="violet" class="creat-form_radio__btn--style"></span></button>
+                                </div>
+                                <button type="submit" id="btn-submit" class="btn-submit">
+                                    <svg class="svg" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 7H7M7 7H13M7 7V1M7 7V13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    Добавить заметку
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+            </section>
+            <section class="catalog-notes">
+                <div class="button-filter">
+                    <input type="checkbox" id="checkbox-filter" name="catalog-notes-filter" value="all" >
+                    <p class="button-filter__title">Показать только избранные заметки</p>
+                </div>
+                <div class="message-notElement">
+                    <p class="massage-notElement__text">У вас нет еще ни одной заметки <br>
+                        Заполните поля выше и создайте свою первую заметку!</p>
+                </div>
+                <ul class="notes-list" id="notes-list"></ul>
+            </section>
+            <section class="add-note">
+                <div class="message">
+                    <div class="error-title">
+                        <img class="error-title-img" src="assets/images/warning.svg" alt="Warning">
+                        <p class="error-title-text">Максимальная длина заголовка - 50 символов</p>
+                    </div>
+                    <div class="error-description">
+                        <img class="error-description-img" src="assets/images/warning.svg" alt="Warning">
+                        <p class=" ">Максимальная длина текста - 200 символов</p>
+                    </div>
+                    <div class="completed ">
+                        <img class="completed-img" src="assets/images/done.svg">
+                        <p class="completed-text">Заметка добавлена!</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+<script src="main.js"></script>
+</body>
+</html>
+
